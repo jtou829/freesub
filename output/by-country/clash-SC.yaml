@@ -13,18 +13,22 @@ proxies:
   udp: true
 - name: 🇸🇨 SC 02 - xiaohe
   type: vless
-  server: 154.197.64.252
+  server: 45.145.56.134
   port: 443
-  uuid: 20b436fc-2c54-4248-b70d-14b8d6916d41
+  uuid: 881ae950-6a86-491e-aa90-7087d243637c
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: worker3.harijo3330.workers.dev
-  network: ws
-  ws-opts:
-    path: /HGCmKaXbRNqpZqMv
-    headers:
-      Host: worker3.harijo3330.workers.dev
+  servername: de5.omgcloud.ru
+- name: 🇸🇨 SC 03 - xiaohe
+  type: vless
+  server: 45.145.56.134
+  port: 443
+  uuid: 881ae950-6a86-491e-aa90-7087d243637c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: de5.omgcloud.ru
 proxy-groups:
 - name: PROXIES
   type: select
@@ -32,6 +36,7 @@ proxy-groups:
   - AUTO
   - 🇸🇨 SC 01 - xiaohe
   - 🇸🇨 SC 02 - xiaohe
+  - 🇸🇨 SC 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -39,5 +44,6 @@ proxy-groups:
   proxies:
   - 🇸🇨 SC 01 - xiaohe
   - 🇸🇨 SC 02 - xiaohe
+  - 🇸🇨 SC 03 - xiaohe
 rules:
 - MATCH,PROXIES
