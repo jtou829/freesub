@@ -13,7 +13,7 @@ proxies:
   udp: true
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   type: vless
-  server: 195.206.235.232
+  server: 79.182.70.232
   port: 443
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
@@ -25,7 +25,7 @@ proxies:
   client-fingerprint: chrome
 - name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   type: vless
-  server: leviko-ru0379.shopingggg.ir
+  server: 5.23.53.44
   port: 443
   uuid: 62713f49-9138-410b-b249-7a53c843c5d2
   udp: true
@@ -36,7 +36,7 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: leviko-ru0379.shopingggg.ir
+      Host: 5.23.53.44
 proxy-groups:
 - name: PROXIES
   type: select
