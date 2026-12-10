@@ -11,33 +11,17 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f
   udp: true
-- name: 🇷🇴 RO 02 - xiaohe
-  type: vless
-  server: 104.21.75.4
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-3491f38fc8f6
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: rezblheru5ds.8cznx9eeukls.workers.dev
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/3491f38fc8f6/loc-0
-    headers:
-      Host: rezblheru5ds.8cznx9eeukls.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇷🇴 RO 01 - xiaohe
-  - 🇷🇴 RO 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇷🇴 RO 01 - xiaohe
-  - 🇷🇴 RO 02 - xiaohe
 rules:
 - MATCH,PROXIES
