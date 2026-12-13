@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇧🇷 BR 02 - xiaohe
   type: vmess
   server: 103.88.232.55
