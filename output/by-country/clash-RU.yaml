@@ -6,58 +6,46 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   type: vless
-  server: 168.113.137.79
+  server: api.14887277.xyz
   port: 443
-  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  uuid: 00000000-0000-0001-0000-000000000000
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ridge79.nookandladle.xyz
+  servername: bioton-trade.ru
   network: ws
   ws-opts:
-    path: /api/ridge/r79-nl
+    path: /session-ws
     headers:
-      Host: 168.113.137.79
+      Host: fade.api.14887277.xyz
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   type: vless
-  server: cedar74.tidecanvas.top
-  port: 443
-  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  server: 185.86.147.204
+  port: 14443
+  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: cedar74.tidecanvas.top
+  servername: ras.rtkdvbr.cc
   network: ws
   ws-opts:
-    path: /api/wash/v74-de
+    path: /euapws
     headers:
-      Host: cedar74.tidecanvas.top
+      Host: ras.rtkdvbr.cc
 - name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   type: vless
-  server: 168.113.137.79
+  server: api.14887277.xyz
   port: 443
-  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  uuid: aaae4a69-4dfa-0001-87e7-c65107bdca05
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ridge79.nookandladle.xyz
+  servername: bioton-trade.ru
   network: ws
   ws-opts:
-    path: /api/ridge/r79-nl
+    path: /session-ws
     headers:
-      Host: ridge79.nookandladle.xyz
-- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  type: vless
-  server: 45.92.143.22
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-  servername: 95e489t.pl17.hopnode.icu
-  client-fingerprint: chrome
+      Host: fade.api.14887277.xyz
 proxy-groups:
 - name: PROXIES
   type: select
@@ -66,7 +54,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -75,6 +62,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
 rules:
 - MATCH,PROXIES
