@@ -5,17 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
-  type: vless
-  server: f776ae32.al4.hopnode.icu
-  port: 443
-  uuid: e777327e-b885-4aba-9a4f-e0d0fc0986fb
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Py-w6Mv3rwwqYnpFKkK76dKCM_3v_fZQhSF5zmRnJik
-  servername: f776ae32.al4.hopnode.icu
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
