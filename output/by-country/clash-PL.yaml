@@ -6,43 +6,29 @@ log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - xiaohe
   type: ss
-  server: 178.95.224.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇱 PL 02 - xiaohe
-  type: vless
-  server: 2.27.171.13
-  port: 443
-  uuid: a560ae32-a2f9-4bcd-b1fc-e8b145c208fe
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: sweetshop.freeprovider.online
-  network: ws
-  ws-opts:
-    path: /api/track/visits
-    headers:
-      Host: sweetshop.freeprovider.online
-- name: 🇵🇱 PL 03 - xiaohe
-  type: ss
   server: 84.20.4.84
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇵🇱 PL 04 - xiaohe
+- name: 🇵🇱 PL 02 - xiaohe
+  type: ss
+  server: 178.95.224.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇱 PL 03 - xiaohe
   type: vless
-  server: 185.223.57.113
+  server: 212.2.39.52
   port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
-  servername: db66aft.ch1.h1clayd.click
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+  servername: 8d3887t.nl25.h1clayd.shop
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
@@ -52,7 +38,6 @@ proxy-groups:
   - 🇵🇱 PL 01 - xiaohe
   - 🇵🇱 PL 02 - xiaohe
   - 🇵🇱 PL 03 - xiaohe
-  - 🇵🇱 PL 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -61,6 +46,5 @@ proxy-groups:
   - 🇵🇱 PL 01 - xiaohe
   - 🇵🇱 PL 02 - xiaohe
   - 🇵🇱 PL 03 - xiaohe
-  - 🇵🇱 PL 04 - xiaohe
 rules:
 - MATCH,PROXIES
