@@ -6,14 +6,15 @@ log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
   type: vmess
-  server: 144.225.242.98
-  port: 38199
-  uuid: bb8ace6a-a3ed-4f85-b507-147476c312e0
+  server: 168.222.66.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
   type: vmess
   server: 144.225.242.98
@@ -46,15 +47,14 @@ proxies:
   skip-cert-verify: true
 - name: 🇹🇷 土耳其 (Turkey) 05 - xiaohe
   type: vmess
-  server: 168.222.66.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 144.225.242.98
+  port: 38199
+  uuid: bb8ace6a-a3ed-4f85-b507-147476c312e0
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
