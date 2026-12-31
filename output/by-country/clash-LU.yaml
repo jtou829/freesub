@@ -36,7 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇱🇺 LU 04 - xiaohe
   type: ss
   server: 158.173.198.9
