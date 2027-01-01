@@ -4,22 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
-  type: vmess
-  server: 103.225.22.54
-  port: 56780
-  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
-    headers:
-      Host: www.bing.com
-- name: 🇱🇺 LU 02 (家宽) - xiaohe
+- name: 🇱🇺 LU 01 (家宽) - xiaohe
   type: ss
   server: 92.223.88.176
   port: 19999
@@ -31,14 +16,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
-  - 🇱🇺 LU 02 (家宽) - xiaohe
+  - 🇱🇺 LU 01 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
-  - 🇱🇺 LU 02 (家宽) - xiaohe
+  - 🇱🇺 LU 01 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
